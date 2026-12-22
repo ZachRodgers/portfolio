@@ -311,7 +311,7 @@
 
 .recipes-floating-nav {
     position: fixed;
-    right: clamp(10px, calc(50% - 620px), 80px);
+    right: 12px;
     top: 50%;
     transform: translateY(-50%);
     display: flex;
@@ -322,6 +322,12 @@
     pointer-events: none;
     transition: opacity 200ms ease, transform 200ms ease;
     transform: translate(12px, -50%);
+}
+
+@media (min-width: 901px) and (max-width: 1287px) {
+    .recipes-floating-nav {
+        right: max(32px, calc((100vw - 1200px) / 2 + 32px));
+    }
 }
 
 .recipes-floating-nav.visible {
@@ -359,7 +365,7 @@
 @media (max-width: 900px) {
     .recipes-floating-nav {
         left: auto;
-        right: 1rem;
+        right: 2rem;
         top: auto;
         bottom: 1rem;
         transform: none;
