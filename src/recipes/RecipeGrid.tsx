@@ -90,11 +90,11 @@ const RecipeGrid: React.FC<Props> = ({ title, stages, ingredients, scaleAction }
     }
     return (
         <div className="recipe-grid-scroll" role="region" aria-label={`${title} cooking grid`} tabIndex={0}>
-            <div className="recipe-grid-sheet" style={{ width: `max(100%, ${180 + columns * 100}px)` }}>
+            <div className="recipe-grid-sheet" style={{ '--recipe-grid-columns': columns } as React.CSSProperties}>
                 {stages.filter((stage) => /^preheat/i.test(stage.action) && !stage.ingredients.length).map((stage) => (
                     <div className="recipe-grid-setup" key={`setup-${stage.instruction}`}>{scaleAction(stage.action)}</div>
                 ))}
-            <div className="recipe-method-grid" style={{ width: `max(100%, ${180 + columns * 100}px)`, gridTemplateColumns: `minmax(170px, 1.4fr) repeat(${columns}, minmax(100px, 1fr))`, gridTemplateRows: `repeat(${rows.length}, minmax(42px, auto))` }}>
+            <div className="recipe-method-grid" style={{ gridTemplateRows: `repeat(${rows.length}, minmax(42px, auto))` }}>
                 {rows.map((ingredient, row) => {
                     const firstAction = Math.min(columns + 1, ...nodes.filter((node, index) => node.rows.includes(ingredient) && !(/^preheat/i.test(stages[index].action) && !stages[index].ingredients.length)).map((node) => node.column));
                     return <div className={`recipe-grid-ingredient ${row === rows.length - 1 ? 'recipe-grid-cell-bottom' : ''}`} key={`ingredient-${ingredient}`} style={{ gridColumn: `1 / ${firstAction + 1}`, gridRow: row + 1 }}>{ingredients[ingredient]}</div>;
