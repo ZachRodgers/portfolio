@@ -50,6 +50,69 @@
           8
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "after": [],
+          "action": "Cook medium-high\nDrain"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0
+          ],
+          "action": "Stir in\nSimmer 5 min"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            9,
+            10,
+            11
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            0,
+            8
+          ],
+          "after": [
+            2,
+            3
+          ],
+          "action": "Layer sauce, noodles and ⅓ cheese mixture\nMake 3 layers\nTop with mozzarella"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake covered 45 min\nBake uncovered 15 min"
+        }
       ]
     },
     {
@@ -107,7 +170,79 @@
           9
         ],
         []
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "action": "Mix",
+          "ingredients": [
+            0,
+            2
+          ],
+          "after": []
+        },
+        {
+          "instruction": 0,
+          "action": "Knead 8 min",
+          "ingredients": [
+            1
+          ],
+          "after": [
+            0
+          ]
+        },
+        {
+          "instruction": 1,
+          "action": "Rest 30 min\nCut in {{4}}\nRoll thin\nBoil 2-3 min",
+          "ingredients": [],
+          "after": [
+            1
+          ]
+        },
+        {
+          "instruction": 2,
+          "action": "Mix",
+          "ingredients": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": []
+        },
+        {
+          "instruction": 3,
+          "action": "Preheat oven to 400°F\nGrease 11×17 pan",
+          "ingredients": [],
+          "after": [
+            2
+          ]
+        },
+        {
+          "instruction": 4,
+          "action": "Layer noodles, cheese mixture and zucchini\nMake 3 layers\nTop with mozzarella",
+          "ingredients": [
+            8,
+            9
+          ],
+          "after": [
+            3,
+            4
+          ]
+        },
+        {
+          "instruction": 5,
+          "action": "Bake covered 45 min\nBake uncovered 15 min",
+          "ingredients": [],
+          "after": [
+            5
+          ]
+        }
+      ],
+      "gridIngredientOverrides": {
+        "3": "3 cups spinach, wilted"
+      }
     },
     {
       "section": "Meals",
@@ -136,8 +271,7 @@
       "time": "1h 15m",
       "instructionIngredients": [
         [],
-        [
-        ],
+        [],
         [
           0,
           1,
@@ -153,7 +287,54 @@
         ],
         [],
         []
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 375°F"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "after": [
+            0
+          ],
+          "action": "Toss"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Spread on foil-lined pan\nCover lightly"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Bake ~1 hr until tender\nFlip occasionally"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "0": "1 rack pork back ribs, separated"
+      }
     },
     {
       "section": "Meals",
@@ -205,7 +386,78 @@
           10
         ],
         []
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 430°F\nLine tray with foil"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1,
+            2,
+            3,
+            11
+          ],
+          "after": [
+            0
+          ],
+          "action": "Stir"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            0,
+            5,
+            6
+          ],
+          "after": [
+            1
+          ],
+          "action": "Season chicken"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            7,
+            8
+          ],
+          "after": [
+            2
+          ],
+          "action": "Rub garlic under and over skin\nAdd parsley"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            4,
+            9,
+            10
+          ],
+          "after": [
+            3
+          ],
+          "action": "Stuff chicken"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Roast 1 hr 15 min\nBaste with mixture halfway and at end\n165°F internal\nRest 10 min"
+        }
+      ],
+      "gridExtraIngredients": [
+        "1 tablespoon lemon juice"
+      ],
+      "gridIngredientOverrides": {
+        "4": "1/2 lemon",
+        "8": "8 cloves garlic, half minced"
+      }
     },
     {
       "section": "Meals",
@@ -243,15 +495,67 @@
           7,
           8
         ],
+        [],
+        [],
         [
-        ],
-        [
-
-        ],
-        [
-          4, 2
+          4,
+          2
         ]
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            3
+          ],
+          "after": [],
+          "action": "Season both sides"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            6,
+            5,
+            7,
+            8
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            0,
+            1
+          ],
+          "action": "Cut slit ¾ through\nStuff"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Sear presentation side down\nMedium-high ~5 min"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            4,
+            2
+          ],
+          "after": [
+            3
+          ],
+          "action": "Flip\nBaste to ~130°F\nFinish with lemon"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "0": "2 salmon fillets, patted dry"
+      }
     },
     {
       "section": "Meals",
@@ -284,8 +588,7 @@
       "time": "45 mins",
       "instructionIngredients": [
         [],
-        [
-        ],
+        [],
         [
           1,
           2,
@@ -309,9 +612,83 @@
           8,
           9
         ],
-        [
-        ]
-      ]
+        []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 425°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0
+          ],
+          "after": [
+            0
+          ],
+          "action": "Spread {{½}} cup sauce in 9×13 dish"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            6
+          ],
+          "after": [],
+          "action": "Cook per package\nDrain"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            7,
+            10
+          ],
+          "after": [
+            1,
+            3
+          ],
+          "action": "Toss\nSeason"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [
+            8,
+            9
+          ],
+          "after": [
+            2,
+            4
+          ],
+          "action": "Layer ½ pasta\nDollop ricotta\nAdd remaining pasta\nTop with cheeses"
+        },
+        {
+          "instruction": 7,
+          "ingredients": [
+            11
+          ],
+          "after": [
+            5
+          ],
+          "action": "Bake 16-22 min until bubbly\nGarnish"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "7": "1 lb spinach, wilted and chopped"
+      }
     },
     {
       "section": "Meals",
@@ -359,7 +736,68 @@
           7
         ],
         []
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 1,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            0,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Melt butter\nCook ~3 min"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            1
+          ],
+          "action": "Stir in\nCook 2 min\nReduce heat"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            5,
+            6,
+            7
+          ],
+          "after": [
+            2
+          ],
+          "action": "Mix\nAdd to pan\nBoil 1 min"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            1
+          ],
+          "after": [
+            3
+          ],
+          "action": "Grease 9×9 dish\nLayer potatoes and sauce\nSeason each layer\nMake 3 layers"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake covered 45 min\nBake uncovered 35-45 min\nRest 15 min"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "1": "4 medium potatoes, peeled and sliced ⅛-¼ inch"
+      }
     },
     {
       "section": "Meals",
@@ -403,6 +841,51 @@
         [
           6
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            8,
+            9
+          ],
+          "after": [],
+          "action": "Boil until al dente\nDrain"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            7
+          ],
+          "after": [],
+          "action": "Sauté\nCook chicken"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            4,
+            5
+          ],
+          "after": [
+            1
+          ],
+          "action": "Stir in\nSimmer"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            6
+          ],
+          "after": [
+            0,
+            2
+          ],
+          "action": "Mix\nRemove from heat\nGarnish"
+        }
       ]
     },
     {
@@ -449,6 +932,60 @@
           8,
           9
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0
+          ],
+          "after": [],
+          "action": "Cook per package"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "after": [],
+          "action": "Sauté"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            5
+          ],
+          "after": [
+            1
+          ],
+          "action": "Blend\nAdd cream if desired"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            6,
+            7
+          ],
+          "after": [
+            0,
+            2
+          ],
+          "action": "Add pasta\nStir on low 1 min"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            8,
+            9
+          ],
+          "after": [
+            3
+          ],
+          "action": "Garnish"
+        }
       ]
     },
     {
@@ -497,8 +1034,7 @@
         [
           2
         ],
-        [
-        ],
+        [],
         [
           6,
           7,
@@ -508,6 +1044,67 @@
           5
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            4
+          ],
+          "after": [],
+          "action": "Cook per package"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [],
+          "action": "Cook"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            2
+          ],
+          "after": [
+            1
+          ],
+          "action": "Push chicken aside\nScramble eggs"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            0,
+            2
+          ],
+          "action": "Toss"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            6,
+            7,
+            8,
+            9,
+            3,
+            5
+          ],
+          "after": [
+            3
+          ],
+          "action": "Mix sauce\nAdd with onion and peanuts\nToss"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Simmer until sauce clings\nGarnish"
+        }
       ]
     },
     {
@@ -548,7 +1145,46 @@
         [
           8
         ]
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [],
+          "action": "Cook\nDrain"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix\nSimmer 1-2 min"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            8
+          ],
+          "after": [
+            1
+          ],
+          "action": "Serve over rice\nDress with Greek salad"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "8": "2 cups white rice, cooked"
+      }
     },
     {
       "section": "Meals",
@@ -593,8 +1229,7 @@
           0,
           1
         ],
-        [
-        ],
+        [],
         [
           2,
           3
@@ -603,7 +1238,80 @@
         [
           4
         ],
-        [6,7,8,9,10,11,12,13]
+        [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [],
+          "action": "Soak overnight\nDrain and rinse"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            5
+          ],
+          "after": [
+            0
+          ],
+          "action": "Add water and more baking soda\nBoil and skim"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            2,
+            3
+          ],
+          "after": [
+            1
+          ],
+          "action": "Cook ~1 hr until tender\nAdd garlic and turmeric\nDo not mash"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Cook 15-20 min until thick"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            3
+          ],
+          "action": "Add cumin"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "after": [],
+          "action": "Cook medium until thick"
+        }
       ]
     },
     {
@@ -655,6 +1363,60 @@
           4,
           5
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            4,
+            5,
+            8,
+            9
+          ],
+          "after": [],
+          "action": "Cook"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1,
+            2,
+            3
+          ],
+          "after": [
+            0
+          ],
+          "action": "Sauté"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            0
+          ],
+          "after": [
+            1
+          ],
+          "action": "Cover and cook 4-5 min\nStir occasionally"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            6,
+            7
+          ],
+          "after": [
+            2
+          ],
+          "action": "Stir in\nSimmer 3-5 min"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Season"
+        }
       ]
     },
     {
@@ -702,6 +1464,61 @@
         [
           9
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [],
+          "action": "Cook medium-high"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "after": [
+            0
+          ],
+          "action": "Sauté"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            6,
+            7
+          ],
+          "after": [
+            1
+          ],
+          "action": "Cook 1 min"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            8
+          ],
+          "after": [
+            2
+          ],
+          "action": "Stir in\nSeason"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            9
+          ],
+          "after": [
+            3
+          ],
+          "action": "Spoon ~¼ cup into each leaf"
+        }
       ]
     },
     {
@@ -737,12 +1554,59 @@
         [
           4
         ],
-        [
-        ],
-        [
-        ],
-        [
-        ]
+        [],
+        [],
+        []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            0
+          ],
+          "action": "Fill centers"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            6
+          ],
+          "after": [],
+          "action": "Heat oil to ~350°F"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            5
+          ],
+          "after": [
+            1
+          ],
+          "action": "Brush edges\nSeal"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            2,
+            3
+          ],
+          "action": "Fry 5-6 at a time\n2-3 min until golden\nDrain"
+        }
       ]
     },
     {
@@ -779,8 +1643,7 @@
       ],
       "time": "25 mins",
       "instructionIngredients": [
-        [
-        ],
+        [],
         [
           3,
           4,
@@ -793,11 +1656,55 @@
           0,
           1
         ],
-        [
-        ],
-        [
-        ]
-      ]
+        [],
+        []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            2
+          ],
+          "after": [],
+          "action": "Heat oil to ~360°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [],
+          "action": "Whisk"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [
+            1
+          ],
+          "action": "Dip in batter then crumbs\nRest"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            0,
+            2
+          ],
+          "action": "Fry 3-4 min until crisp\nServe with ranch"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "0": "20 pickle slices, patted dry"
+      }
     },
     {
       "section": "Appetizers",
@@ -828,6 +1735,30 @@
           6
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "after": [],
+          "action": "Layer\nSeason"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [],
+          "after": [
+            0
+          ],
+          "action": "Toast ~1 min"
+        }
       ]
     },
     {
@@ -855,10 +1786,8 @@
       "icon": "egg-fried",
       "instructionIngredients": [
         [],
-        [
-        ],
-        [
-        ],
+        [],
+        [],
         [
           0,
           3,
@@ -869,6 +1798,61 @@
           2
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1
+          ],
+          "after": [
+            0
+          ],
+          "action": "Cut into {{12}}\nPress into muffin tray"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Prebake 5 min"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            0,
+            3,
+            4,
+            5,
+            2
+          ],
+          "after": [],
+          "action": "Mix\nSave ½ cheese for topping"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            2,
+            3
+          ],
+          "action": "Fill shells\nTop with remaining cheese"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake until egg sets"
+        }
       ]
     },
     {
@@ -899,8 +1883,7 @@
       "amount": 12,
       "icon": "hamburger",
       "instructionIngredients": [
-        [
-        ],
+        [],
         [
           0,
           1
@@ -919,6 +1902,60 @@
           10
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F\nButter pan"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [
+            0
+          ],
+          "action": "Halve buns\nSpread mayo"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            2,
+            3
+          ],
+          "after": [
+            1
+          ],
+          "action": "Layer\nClose buns"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            10
+          ],
+          "after": [
+            2,
+            3
+          ],
+          "action": "Brush tops\nSprinkle seeds\nBake ~10 min\nSlice warm"
+        }
       ]
     },
     {
@@ -936,7 +1973,7 @@
         "Preheat oven to 350°F.",
         "Mix discard, flour, melted butter, and salt into a dough.",
         "Roll very thin with pasta maker or rolling pin (nearly see-through).",
-        "Place on baking sheet, brush with oil, cut to cracker size, bake ~15 minutes, turning halfway; watch closely to avoid burning."
+        "Place on baking sheet, brush with oil, sprinkle with everything bagel seasoning, cut to cracker size, bake ~15 minutes, turning halfway; watch closely to avoid burning."
       ],
       "time": "40 mins",
       "amount": "~100",
@@ -950,7 +1987,48 @@
           3
         ],
         [],
-        []
+        [
+          4
+        ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Roll nearly see-through"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            2
+          ],
+          "action": "Place on baking sheet\nOil, season and cut\nBake ~15 min\nTurn halfway"
+        }
       ]
     },
     {
@@ -1002,7 +2080,71 @@
           8
         ],
         []
-      ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            0,
+            1,
+            2
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            3,
+            4
+          ],
+          "after": [
+            1
+          ],
+          "action": "Stir"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            5,
+            6,
+            7
+          ],
+          "after": [
+            2
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            8
+          ],
+          "after": [
+            3
+          ],
+          "action": "Fold in\nRoll {{12-15}} balls"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake ~10 min until just set"
+        }
+      ],
+      "gridIngredientOverrides": {
+        "0": "1/2 cup butter, melted"
+      }
     },
     {
       "section": "Baking",
@@ -1044,9 +2186,51 @@
           8,
           9
         ],
-        [
-        ],
+        [],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix in order"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Roll into balls\nCoat in sugar"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Bake 8-10 min until just cracking"
+        }
       ]
     },
     {
@@ -1113,6 +2297,84 @@
           10
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 350°F\nLine sheets with parchment"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1
+          ],
+          "after": [
+            0
+          ],
+          "action": "Cream"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            2,
+            3,
+            4
+          ],
+          "after": [
+            1
+          ],
+          "action": "Beat in"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            5,
+            6
+          ],
+          "after": [
+            2
+          ],
+          "action": "Mix until dough"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Scoop ~⅓ cup portions\nFlatten and space out"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake 11-13 min\nCool on pan"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 7,
+          "ingredients": [],
+          "after": [
+            5,
+            6
+          ],
+          "action": "Frost\nChill"
+        }
       ]
     },
     {
@@ -1158,7 +2420,7 @@
         "Add pumpkin purée, milk, egg, and vanilla; mix until a soft sticky dough forms.",
         "Lightly flour a surface and briefly knead until it holds together; pat into a 1-inch disc and cut into 8 wedges.",
         "Bake 14-16 minutes; cool before glazing.",
-        "Mix powdered sugar with milk for a white glaze; mix remaining sugar, milk, vanilla, and spices for a second drizzle; glaze scones."
+        "Mix powdered sugar and milk for glaze; glaze scones. Mix vanilla and spices into remaining glaze and drizzle over scones."
       ],
       "time": "30 mins",
       "amount": 8,
@@ -1190,6 +2452,89 @@
           13,
           14
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 400°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            6
+          ],
+          "after": [
+            1
+          ],
+          "action": "Cut in until crumbly"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "after": [
+            2
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Knead briefly on floured surface\nPat 1-inch disc\nCut {{8}} wedges"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake 14-16 min\nCool"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [
+            11,
+            12
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 6,
+          "action": "Glaze\nMix\nDrizzle",
+          "ingredients": [
+            13,
+            14
+          ],
+          "after": [
+            5,
+            6
+          ]
+        }
       ]
     },
     {
@@ -1267,6 +2612,87 @@
           13,
           14
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "after": [],
+          "action": "Whisk"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            5,
+            6
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Press ½ into pan"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Preheat oven to 350°F"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            3,
+            4
+          ],
+          "action": "Spread over crust\nTop with crumbs\nBake 50-55 min until golden"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [
+            12,
+            13,
+            14
+          ],
+          "after": [],
+          "action": "Whisk"
+        },
+        {
+          "instruction": 6,
+          "action": "Let cool\nAdd drizzle",
+          "ingredients": [],
+          "after": [
+            5,
+            6
+          ]
+        }
       ]
     },
     {
@@ -1351,6 +2777,81 @@
           15,
           16
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 325°F\nLine cupcake pan with {{12}} liners"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [
+            0
+          ],
+          "action": "Mix\nPress into liners\nBake 5 min\nReduce oven to 300°F"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "after": [],
+          "action": "Mix first 4 ingredients\nMix in sour cream and vanilla\nMix in eggs 1 at a time"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            11,
+            12
+          ],
+          "after": [
+            1,
+            2
+          ],
+          "action": "Mix\nLayer with batter\n3 layers each\nEnd with cinnamon sugar"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Bake 15 min\nTurn off oven\nRest 7 min\nCool"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 5,
+          "action": "Pipe frosting",
+          "ingredients": [],
+          "after": [
+            4,
+            5
+          ]
+        }
       ]
     },
     {
@@ -1418,8 +2919,7 @@
           13,
           14
         ],
-        [
-        ],
+        [],
         [
           2,
           3
@@ -1430,9 +2930,83 @@
           5,
           6
         ],
-        [
-        ]
-      ]
+        []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0
+          ],
+          "after": [],
+          "action": "Bake in 9-inch springform\nCool completely"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "after": [],
+          "action": "Mix\nRoll balls\nChill"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            1
+          ],
+          "after": [
+            0
+          ],
+          "action": "Spread ½ ice cream"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            7,
+            4,
+            5,
+            6
+          ],
+          "after": [],
+          "action": "Heat cream\nMix\nCool slightly"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            2,
+            3,
+            4
+          ],
+          "action": "Sprinkle crumbs\nPour fudge\nFreeze 1-2 hr"
+        },
+        {
+          "instruction": 5,
+          "action": "Spread remaining ice cream with dough balls\nDecorate\nFreeze overnight",
+          "ingredients": [],
+          "after": [
+            1,
+            5
+          ]
+        }
+      ],
+      "gridIngredientOverrides": {
+        "3": "1 1/2 tbsp butter, melted"
+      }
     },
     {
       "section": "Baking",
@@ -1468,6 +3042,61 @@
         [],
         [],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            0
+          ],
+          "action": "Add ~½ water\nStir in more until shaggy"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Cover\nRest in warm spot at least 10 hr"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Heat oven to 400°F"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Transfer to oven-safe lidded dish"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake covered 30 min\nBake uncovered 15 min"
+        }
       ]
     },
     {
@@ -1500,10 +3129,8 @@
           2,
           3
         ],
-        [
-        ],
-        [
-        ],
+        [],
+        [],
         [],
         [],
         [
@@ -1511,6 +3138,72 @@
           6
         ],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            4
+          ],
+          "after": [
+            0
+          ],
+          "action": "Grease\nCover\nRefrigerate overnight"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            1
+          ],
+          "action": "Oil dish\nTransfer dough"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Cover\nRest 3-4 hr"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            3
+          ],
+          "action": "Heat oven to 425°F"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            5,
+            6
+          ],
+          "after": [
+            4
+          ],
+          "action": "Oil and dimple dough\nStretch to fill pan\nAdd toppings"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [],
+          "after": [
+            5
+          ],
+          "action": "Bake 25-30 min\nCool ~10 min"
+        }
       ]
     },
     {
@@ -1563,6 +3256,77 @@
           9,
           10
         ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0
+          ],
+          "after": [],
+          "action": "Preheat oven to 375°F\nBake crust 10 min with weights or rice"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Mix"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            4,
+            5,
+            6
+          ],
+          "after": [
+            1
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Cook medium ~7 min until thick\nWhisk constantly"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            7,
+            8
+          ],
+          "after": [
+            3
+          ],
+          "action": "Strain if needed\nStir in"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [],
+          "after": [
+            0,
+            4
+          ],
+          "action": "Pour into crust\nRefrigerate 4 hr or overnight"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            9,
+            10
+          ],
+          "after": [
+            5
+          ],
+          "action": "Top and serve"
+        }
       ]
     },
     {
@@ -1615,8 +3379,7 @@
           1,
           2
         ],
-        [
-        ],
+        [],
         [
           4,
           5
@@ -1635,9 +3398,96 @@
           13
         ],
         [],
-        [
-        ],
+        [],
         []
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "after": [],
+          "action": "Simmer with {{1}} cup cream 5 min\nCook medium-low 30-35 min until amber\nStir"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [],
+          "after": [
+            0
+          ],
+          "action": "Whisk in remaining {{¾}} cup cream\nStrain"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            4,
+            5
+          ],
+          "after": [],
+          "action": "Simmer 6-8 min\nPurée"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [],
+          "after": [
+            2
+          ],
+          "action": "Preheat oven to 350°F\nButter {{6}} 6-oz ramekins on tray"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "after": [],
+          "action": "Whisk"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "after": [
+            3,
+            4
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [],
+          "after": [
+            5
+          ],
+          "action": "Divide into ramekins\nBake 20-25 min until toothpick is clean"
+        },
+        {
+          "instruction": 7,
+          "ingredients": [],
+          "after": [
+            1,
+            6
+          ],
+          "action": "Halve cakes\nLayer sauce and cake in ramekins\nStart and end with sauce"
+        },
+        {
+          "instruction": 8,
+          "ingredients": [],
+          "after": [
+            7
+          ],
+          "action": "Bake 10-15 min until bubbling\nCool slightly\nServe with ice cream"
+        }
       ]
     }
   ]

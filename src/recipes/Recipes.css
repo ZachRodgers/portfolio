@@ -927,3 +927,70 @@
     text-decoration: line-through;
     color: #8a8a8a;
 }
+
+.recipe-instructions-grid {
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.recipe-instructions-grid .instructions-header {
+    padding: 1rem 1rem 0;
+}
+
+.recipe-grid-preparation {
+    margin: .5rem 1rem;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.recipe-grid-scroll {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    margin-top: .5rem;
+}
+
+.recipe-grid-scroll:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -3px;
+}
+
+.recipe-grid-setup {
+    white-space: pre-line;
+    border-top: 1px solid #d0d0d0;
+    padding: .45rem .75rem;
+    text-align: center;
+    font-size: 14px;
+    color: #2d2d2d;
+}
+
+.recipe-method-grid {
+    display: grid;
+    border-top: 1px solid #d0d0d0;
+    min-width: 100%;
+    color: #2d2d2d;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.recipe-grid-ingredient,
+.recipe-grid-action,
+.recipe-grid-empty {
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.recipe-grid-ingredient,
+.recipe-grid-action {
+    display: flex;
+    align-items: center;
+    padding: .6rem .75rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.recipe-grid-ingredient { background: #fafafa; }
+.recipe-grid-action,
+.recipe-grid-empty { border-left: 1px solid #d0d0d0; }
+.recipe-grid-action { justify-content: center; text-align: center; white-space: pre-line; }
+.recipe-grid-ingredient { display: block; align-content: center; }
+.recipe-grid-cell-bottom { border-bottom: 0; }
