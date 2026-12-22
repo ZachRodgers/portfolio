@@ -711,7 +711,8 @@
           "after": [],
           "action": "Blend\nServe with salmon"
         }
-      ]
+      ],
+      "icon": "fish"
     },
     {
       "section": "Meals",
@@ -1341,6 +1342,99 @@
       "gridIngredientOverrides": {
         "8": "2 cups white rice, cooked"
       }
+    },
+    {
+      "section": "Meals",
+      "title": "Lebanese Rice",
+      "image": "lebanese_rice.jpg",
+      "time": "30 mins",
+      "ingredients": [
+        "1 lb ground beef",
+        "3 tbsp butter",
+        "Ground allspice, to taste",
+        "Ground black pepper, to taste",
+        "1/2 tsp cinnamon",
+        "Ground cloves, to taste",
+        "Ground nutmeg, to taste",
+        "Ground ginger, to taste",
+        "1 tsp salt",
+        "1 1/2 cups white rice, rinsed",
+        "2 1/4 cups chicken broth",
+        "Slivered almonds"
+      ],
+      "instructions": [
+        "Brown ground beef over medium heat. Add butter, allspice, black pepper, cinnamon, cloves, nutmeg, ginger and salt; cook for a few minutes.",
+        "Stir in rinsed rice and chicken broth. Bring to a boil, cover and cook on medium-low for 15 minutes until the liquid is absorbed.",
+        "Toast slivered almonds until golden. Top rice with almonds."
+      ],
+      "instructionIngredients": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0
+          ],
+          "after": [],
+          "action": "Cook"
+        },
+        {
+          "instruction": 0,
+          "ingredients": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "after": [
+            0
+          ],
+          "action": "Season"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            9,
+            10
+          ],
+          "after": [
+            1
+          ],
+          "action": "Mix\nBring to boil\nCover\nCook medium-low 15 min"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            11
+          ],
+          "after": [
+            2
+          ],
+          "action": "Toast\nAdd on top"
+        }
+      ]
     },
     {
       "section": "Meals",

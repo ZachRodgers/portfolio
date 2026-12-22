@@ -11,6 +11,7 @@ import {
     X,
     Timer,
     Hash,
+    Fish,
     Croissant,
     EggFried,
     Hamburger,
@@ -321,6 +322,7 @@ type LucideIcon = React.ComponentType<LucideProps>;
 const iconMap: Record<string, LucideIcon> = {
     timer: Timer,
     hash: Hash,
+    fish: Fish,
     croissant: Croissant,
     'egg-fried': EggFried,
     hamburger: Hamburger,
