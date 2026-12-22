@@ -1,6 +1,8 @@
 import { industrialFooterProjects, uxFooterProjects, footerPages, PageProps } from '../siteContent';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
+    ListChecks,
+    Table2,
     ArrowUpToLine,
     ArrowUp,
     ArrowDown,
@@ -9,6 +11,7 @@ import {
     X,
     Timer,
     Hash,
+    Fish,
     Croissant,
     EggFried,
     Hamburger,
@@ -30,6 +33,7 @@ import {
 } from 'lucide-react';
 import Footer from '../shared/components/Footer';
 import './Recipes.css';
+import RecipeGrid, { GridStage } from './RecipeGrid';
 
 type Recipe = {
     title: string;
@@ -38,6 +42,9 @@ type Recipe = {
     ingredients?: string[] | string | IngredientSection[];
     instructions?: string[] | string;
     instructionIngredients?: number[][];
+    grid?: GridStage[];
+    gridIngredientOverrides?: Record<string, string>;
+    gridExtraIngredients?: string[];
     tag?: string;
     time?: string;
     amount?: number | string;
@@ -227,7 +234,7 @@ const formatNumber = (value: number) => {
 };
 
 const formatQuantity = (value: number) => {
-    const denominators = [2, 3, 4, 8];
+    const denominators = [2, 3, 4, 5, 6, 8, 10, 12, 16];
     const whole = Math.floor(value + 1e-6);
     const frac = value - whole;
 
@@ -239,6 +246,7 @@ const formatQuantity = (value: number) => {
         if (diff < best.diff) best = { diff, denom, num };
     });
 
+    if (best.diff > 0.0001) return formatNumber(value);
     let fractionPart = '';
     if (best.num !== 0) {
         const divisor = gcd(best.num, best.denom);
@@ -290,14 +298,15 @@ const measurementUnits =
     '(cups?|cup|tbsp\\.?|tablespoons?|tbs\\.?|tsp\\.?|teaspoons?|lbs?\\.?|pounds?|oz\\.?|ounces?|grams?|g\\b|kg\\b|ml\\b|l\\b|liters?|teaspoons?|tablespoons?|cloves?|eggs?|cans?|packages?|pkgs?|pkg|slices?|pieces?|sprigs?|leaves?|fillets?|filets?|breasts?|thighs?|drumsticks?|ribs?|sticks?|heads?|cups?|noodles?|lasagna)';
 
 const scaleIngredientText = (text: string, multiplier: number) => {
-    const regex = new RegExp(`(${rangePattern})(\\s*)(?=${measurementUnits}\\b)?`, 'gi');
-    const scaled = text.replace(regex, (_, qty: string, space: string) => {
-        const value = scaleRangeString(qty, multiplier);
-        const spacer = space && space.length > 0 ? space : ' ';
-        return `${value}${spacer}`;
+    const regex = new RegExp(`^(\\s*~?\\s*)(${rangePattern})(?=\\s|$)`, 'i');
+    return text.replace(regex, (_, prefix: string, quantity: string) => {
+        const suffix = quantity.endsWith('+') ? '+' : '';
+        return `${prefix}${scaleRangeString(quantity, multiplier)}${suffix}`;
     });
-    return reduceFractionString(scaled);
 };
+
+const scaleGridAction = (text: string, multiplier: number) =>
+    formatFractions(text.replace(/\{\{([^{}]+)\}\}/g, (_, quantity: string) => scaleRangeString(quantity, multiplier)));
 
 const scaleInstructionText = (text: string, multiplier: number) => {
     const regex = new RegExp(`\\b(${rangePattern})(\\s*)(?=${measurementUnits}\\b)`, 'gi');
@@ -313,6 +322,7 @@ type LucideIcon = React.ComponentType<LucideProps>;
 const iconMap: Record<string, LucideIcon> = {
     timer: Timer,
     hash: Hash,
+    fish: Fish,
     croissant: Croissant,
     'egg-fried': EggFried,
     hamburger: Hamburger,
@@ -381,6 +391,7 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
     const [openShareFor, setOpenShareFor] = useState<string | null>(null);
     const [closingShare, setClosingShare] = useState<string | null>(null);
     const [usedIngredients, setUsedIngredients] = useState<Record<string, Record<string, boolean>>>({});
+    const [listViews, setListViews] = useState<Record<string, boolean>>({});
     const [showStepIngredients, setShowStepIngredients] = useState<Record<string, boolean>>({});
     const [searchResults, setSearchResults] = useState<
         { anchorId: string; title: string; image: string; section?: string; snippet?: string; type: 'title' | 'text' }[]
@@ -830,6 +841,12 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
             setShareSuccess((prev) => ({ ...prev, [recipe.anchorId]: null }));
             closeShareMenu(recipe.anchorId);
         }, 300);
+    };
+
+    const renderIngredient = (item: string, multiplier: number) => {
+        const { label, detail } = splitIngredientLabel(scaleIngredientText(item, multiplier));
+        const { main, note } = splitDetailNote(detail);
+        return <>{label && <span className="ingredient-label">{label}: </span>}<span className="ingredient-detail">{formatFractions(main)}</span>{note && <> <span className="ingredient-note">{formatFractions(note)}</span></>}</>;
     };
 
     const getScaledIngredients = (recipe: Recipe & { anchorId: string }) => {
@@ -1385,17 +1402,11 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
                                                         className={`ingredient-list ${collapsedSections[recipe.anchorId]?.[secIdx] ? 'collapsed' : ''}`}
                                                     >
                                                         {section.items.map((item, index) => {
-                                                            const multiplier = multipliers[recipe.anchorId] || 1;
-                                                            const scaledItem = scaleIngredientText(item, multiplier);
-                                                            const { label, detail } = splitIngredientLabel(scaledItem);
-                                                            const { main, note } = splitDetailNote(detail);
                                                             const ingredientKey = `${recipe.anchorId}-${secIdx}-${index}`;
                                                             const isUsed = usedIngredients[recipe.anchorId]?.[ingredientKey];
                                                             return (
                                                                 <li key={ingredientKey} className={isUsed ? 'ingredient-used' : ''}>
-                                                                    {label && <span className="ingredient-label">{label}:</span>}{' '}
-                                                                    <span className="ingredient-detail">{formatFractions(main)}</span>
-                                                                    {note && <span className="ingredient-note"> {formatFractions(note)}</span>}
+                                                                    {renderIngredient(item, multipliers[recipe.anchorId] || 1)}
                                                                 </li>
                                                             );
                                                         })}
@@ -1403,10 +1414,19 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
                                                 </div>
                                             ))}
                                         </div>
-                                        <div className="recipe-instructions">
+                                        <div className={`recipe-instructions ${!listViews[recipe.anchorId] && recipe.grid ? 'recipe-instructions-grid' : ''}`}>
                                             <div className="instructions-header">
                                                 <h2>Instructions</h2>
                                                 <button
+                                                    type="button"
+                                                    className="instruction-toggle"
+                                                    aria-label={listViews[recipe.anchorId] ? 'Show cooking grid' : 'Show instruction steps'}
+                                                    title={listViews[recipe.anchorId] ? 'Show cooking grid' : 'Show instruction steps'}
+                                                    onClick={() => setListViews((prev) => ({ ...prev, [recipe.anchorId]: !prev[recipe.anchorId] }))}
+                                                >
+                                                    {listViews[recipe.anchorId] ? <Table2 size={16} /> : <ListChecks size={16} />}
+                                                </button>
+                                                {listViews[recipe.anchorId] && <button
                                                     type="button"
                                                     className="instruction-toggle"
                                                     onClick={() =>
@@ -1416,6 +1436,7 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
                                                         }))
                                                     }
                                                     aria-pressed={!!showStepIngredients[recipe.anchorId]}
+                                                    aria-label="Toggle ingredient usage"
                                                     title="Toggle ingredient usage"
                                                 >
                                                     {showStepIngredients[recipe.anchorId] ? (
@@ -1423,11 +1444,20 @@ const Recipes: React.FC<PageProps> = ({ mainRoute }) => {
                                                     ) : (
                                                         <ListIndentIncrease size={16} />
                                                     )}
-                                                </button>
+                                                </button>}
                                             </div>
-                                            <ul className="instruction-list">
-                                                {renderInstructionItems(recipe, multipliers[recipe.anchorId] || 1)}
-                                            </ul>
+                                            {listViews[recipe.anchorId] || !recipe.grid ? (
+                                                <ul className="instruction-list">
+                                                    {renderInstructionItems(recipe, multipliers[recipe.anchorId] || 1)}
+                                                </ul>
+                                            ) : (
+                                                <>
+                                                    {recipe.grid.filter((stage) => !stage.ingredients.length && !stage.after.length && !/^preheat/i.test(stage.action)).map((stage) => (
+                                                        <p className="recipe-grid-preparation" key={stage.instruction}>{scaleGridAction(stage.action, multipliers[recipe.anchorId] || 1)}</p>
+                                                    ))}
+                                                    <RecipeGrid title={recipe.title} stages={recipe.grid} ingredients={[...formatIngredientSections(recipe.ingredients).flatMap((section) => section.items), ...(recipe.gridExtraIngredients || [])].map((item, index) => renderIngredient(recipe.gridIngredientOverrides?.[index] || item, multipliers[recipe.anchorId] || 1))} scaleAction={(action) => scaleGridAction(action, multipliers[recipe.anchorId] || 1)} />
+                                                </>
+                                            )}
                                         </div>
                                     </div>
                                 </article>
