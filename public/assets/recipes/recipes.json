@@ -559,6 +559,162 @@
     },
     {
       "section": "Meals",
+      "title": "Salmon Wellington",
+      "image": "salmon_wellington.jpg",
+      "time": "45 mins",
+      "amount": "6 portions",
+      "ingredients": [
+        {
+          "title": "Wellington",
+          "items": [
+            "600 g salmon fillet, patted dry",
+            "1 sheet puff pastry, thawed",
+            "150 g fresh spinach",
+            "125 g cream cheese",
+            "2 cloves garlic, minced",
+            "1 small shallot, diced",
+            "1 tbsp butter",
+            "1 tbsp Dijon mustard",
+            "1 tbsp lemon juice",
+            "1 egg, beaten",
+            "Salt and pepper"
+          ]
+        },
+        {
+          "title": "Avocado Sauce",
+          "items": [
+            "1 ripe avocado",
+            "2 tbsp mayonnaise",
+            "1-2 tbsp lemon juice",
+            "1 small garlic clove",
+            "1 tsp Dijon mustard",
+            "1-2 tbsp fresh dill, optional",
+            "Salt and pepper",
+            "1-3 tbsp water"
+          ]
+        }
+      ],
+      "instructions": [
+        "Preheat oven to 400°F.",
+        "Sauté shallot and garlic in butter. Add spinach and cook until wilted; drain well.",
+        "Mix in cream cheese, lemon juice, salt and pepper. Let cool completely.",
+        "Season salmon with salt, pepper and Dijon mustard.",
+        "Spread spinach filling on pastry and place salmon on top. Wrap, seal and place seam-side down. Brush with egg and score the top.",
+        "Bake 25-30 minutes until golden and salmon reaches 145°F. Rest 5 minutes before slicing.",
+        "Blend avocado sauce ingredients until smooth. Serve with salmon."
+      ],
+      "instructionIngredients": [
+        [],
+        [
+          5,
+          4,
+          6,
+          2
+        ],
+        [
+          3,
+          8,
+          10
+        ],
+        [
+          0,
+          7,
+          10
+        ],
+        [
+          1,
+          9
+        ],
+        [],
+        [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [],
+          "after": [],
+          "action": "Preheat oven to 400°F"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            5,
+            4,
+            6,
+            2
+          ],
+          "after": [],
+          "action": "Sauté"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [
+            3,
+            8,
+            10
+          ],
+          "after": [
+            1
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            0,
+            7
+          ],
+          "after": [],
+          "action": "Season"
+        },
+        {
+          "instruction": 4,
+          "ingredients": [
+            1,
+            9
+          ],
+          "after": [
+            2,
+            3
+          ],
+          "action": "Wrap and seal\nBrush with egg\nScore top"
+        },
+        {
+          "instruction": 5,
+          "ingredients": [],
+          "after": [
+            4
+          ],
+          "action": "Bake 25-30 min\n145°F internal\nRest 5 min"
+        },
+        {
+          "instruction": 6,
+          "ingredients": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "after": [],
+          "action": "Blend\nServe with salmon"
+        }
+      ]
+    },
+    {
+      "section": "Meals",
       "title": "Baked Ziti",
       "image": "baked_ziti.jpg",
       "ingredients": [
