@@ -3260,6 +3260,92 @@
     },
     {
       "section": "Baking",
+      "title": "Dubai Chocolate",
+      "image": "dubai_chocolate.jpg",
+      "ingredients": [
+        "1 cup milk chocolate chips",
+        "3 tbsp butter",
+        "2 cups kataifi pastry, chopped and thawed",
+        "~3/4 cup pistachio cream",
+        "2 tbsp tahini",
+        "1/4 tsp salt",
+        "1 cup milk chocolate chips"
+      ],
+      "instructions": [
+        "Melt and temper half the chocolate. Coat the bottom and sides of a mold; chill 10 minutes.",
+        "Toast kataifi in butter until golden and crisp. Mix in pistachio cream, tahini and salt.",
+        "Add filling to the mold and chill 10 minutes.",
+        "Melt and temper the remaining chocolate. Spread over the filling and refrigerate until set."
+      ],
+      "instructionIngredients": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [],
+        [
+          6
+        ]
+      ],
+      "grid": [
+        {
+          "instruction": 0,
+          "ingredients": [
+            0
+          ],
+          "after": [],
+          "action": "Melt and temper\nCoat mold\nChill 10 min"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            1,
+            2
+          ],
+          "after": [],
+          "action": "Toast until golden"
+        },
+        {
+          "instruction": 1,
+          "ingredients": [
+            3,
+            4,
+            5
+          ],
+          "after": [
+            1
+          ],
+          "action": "Mix"
+        },
+        {
+          "instruction": 2,
+          "ingredients": [],
+          "after": [
+            0,
+            2
+          ],
+          "action": "Add filling\nChill 10 min"
+        },
+        {
+          "instruction": 3,
+          "ingredients": [
+            6
+          ],
+          "after": [
+            3
+          ],
+          "action": "Melt and temper\nAdd top layer\nRefrigerate until set"
+        }
+      ]
+    },
+    {
+      "section": "Baking",
       "title": "Fake Sourdough",
       "image": "sourdough.jpg",
       "ingredients": [
